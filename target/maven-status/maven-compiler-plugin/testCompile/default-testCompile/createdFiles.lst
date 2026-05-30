@@ -1,0 +1,9 @@
+cn\edu\hust\conf\ConfigurationManagerTest.class
+cn\edu\hust\dao\SessionDetailTest.class
+cn\edu\hust\dao\SessionRandomExtractDaoTest.class
+cn\edu\hust\dao\TaskDaoTest.class
+cn\edu\hust\json\FastJsonTest.class
+cn\edu\hust\jdbc\JDBCHelperTest$1.class
+cn\edu\hust\jdbc\JDBCHelperTest.class
+cn\edu\hust\utils\ParamUtilsTest.class
+cn\edu\hust\dao\SessionAggrDao.class

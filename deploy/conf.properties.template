@@ -1,0 +1,21 @@
+# JDBC数据库配置
+# 数据库驱动
+jdbc.driver=com.mysql.cj.jdbc.Driver
+
+# 数据库连接URL - 请根据实际情况修改
+# 格式: jdbc:mysql://主机地址:端口/数据库名?参数
+jdbc.url=jdbc:mysql://localhost:3306/BigDataPlatm?useUnicode=true&characterEncoding=UTF-8
+
+# 数据库用户名
+jdbc.username=root
+
+# 数据库密码
+jdbc.password=root
+
+# 数据库连接池大小
+jdbc.active=20
+
+# Spark运行模式配置
+# true: 本地模式 (适合开发和测试)
+# false: 集群模式 (适合生产环境)
+spark.local=true
